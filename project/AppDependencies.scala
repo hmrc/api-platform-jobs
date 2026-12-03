@@ -6,7 +6,7 @@ object AppDependencies {
   private lazy val bootstrapVersion    = "10.8.0"
   private lazy val hmrcMongoVersion    = "2.14.0"
   private lazy val commonDomainVersion = "1.4.0"
-  private lazy val appDomainVersion    = "1.6.0"
+  private lazy val appDomainVersion    = "1.8.0"
   private lazy val orgDomainVersion    = "1.25.0"
 
   private lazy val compileDeps = Seq(
